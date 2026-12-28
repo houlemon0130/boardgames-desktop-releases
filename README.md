@@ -14,7 +14,7 @@
 | --- | --- | --- |
 | **Android（ARM64）** | `ali-boardgames-android-arm64-*.apk` | 完整离线独立版，内置 32 款桌游与全套图包；打开直进首页，支持本机建房（国内 P2P / 局域网）与切换加入好友房间 |
 | **Windows（x64）** | `ali-boardgames-win-x64-setup-*.exe` | 一键安装向导，卸载保留个人存档与历史记录；另提供免安装绿色版 `ali-boardgames-win-x64-*.zip` |
-| **macOS（Apple Silicon）** | `ali-boardgames-mac-arm64-*.dmg` | 支持 M1–M4，拖入「应用程序」即可使用；热更新落在用户目录，不破坏应用包 |
+| **macOS（Apple Silicon）** | `ali-boardgames-mac-arm64-*.dmg` | 原生独立桌面窗口应用（M1–M4，无需外部浏览器），拖入「应用程序」即可使用；关闭窗口保持服务在线、点程序坞秒恢复，`Cmd+Q` 优雅停服，热更新落在用户目录不破坏签名 |
 
 ## 核心特性
 
